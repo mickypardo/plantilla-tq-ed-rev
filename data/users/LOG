@@ -1,0 +1,15 @@
+2026/06/30-19:08:15.338 2de4 Recovering log #309
+2026/06/30-19:08:15.341 2de4 Delete type=0 #309
+2026/06/30-19:08:15.341 2de4 Delete type=3 #307
+2026/06/30-19:33:00.255 1aac Level-0 table #314: started
+2026/06/30-19:33:00.257 1aac Level-0 table #314: 1401 bytes OK
+2026/06/30-19:33:00.258 1aac Delete type=0 #312
+2026/06/30-19:33:00.338 1aac Manual compaction at level-0 from '!users!536BPBXI6N0LzeOu' @ 72057594037927935 : 1 .. '!users!I9RTVqvCF5qvBH2j' @ 0 : 0; will stop at (end)
+2026/06/30-19:33:00.338 1aac Manual compaction at level-1 from '!users!536BPBXI6N0LzeOu' @ 72057594037927935 : 1 .. '!users!I9RTVqvCF5qvBH2j' @ 0 : 0; will stop at '!users!I9RTVqvCF5qvBH2j' @ 245 : 1
+2026/06/30-19:33:00.339 1aac Compacting 1@1 + 1@2 files
+2026/06/30-19:33:00.341 1aac Generated table #315@1: 2 keys, 1401 bytes
+2026/06/30-19:33:00.341 1aac Compacted 1@1 + 1@2 files => 1401 bytes
+2026/06/30-19:33:00.342 1aac compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/06/30-19:33:00.342 1aac Delete type=2 #302
+2026/06/30-19:33:00.342 1aac Delete type=2 #314
+2026/06/30-19:33:00.397 1aac Manual compaction at level-1 from '!users!I9RTVqvCF5qvBH2j' @ 245 : 1 .. '!users!I9RTVqvCF5qvBH2j' @ 0 : 0; will stop at (end)

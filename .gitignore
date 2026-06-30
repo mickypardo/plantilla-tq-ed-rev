@@ -1,0 +1,5 @@
+# Ignorar archivos de bloqueo de base de datos
+**/LOCK
+
+# Ignorar archivos temporales o de conflicto de sincronización
+**/*.sync-conflict-*

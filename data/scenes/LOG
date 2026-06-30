@@ -1,0 +1,15 @@
+2026/06/30-19:08:15.311 38b8 Recovering log #288
+2026/06/30-19:08:15.311 38b8 Delete type=0 #288
+2026/06/30-19:08:15.311 38b8 Delete type=3 #286
+2026/06/30-19:33:00.164 1aac Level-0 table #293: started
+2026/06/30-19:33:00.167 1aac Level-0 table #293: 5120 bytes OK
+2026/06/30-19:33:00.168 1aac Delete type=0 #291
+2026/06/30-19:33:00.173 1aac Manual compaction at level-0 from '!scenes!SgLtwL5ucLW4vxGo' @ 72057594037927935 : 1 .. '!scenes!wrfCKpVyj9dvYmD4' @ 0 : 0; will stop at (end)
+2026/06/30-19:33:00.182 1aac Manual compaction at level-1 from '!scenes!SgLtwL5ucLW4vxGo' @ 72057594037927935 : 1 .. '!scenes!wrfCKpVyj9dvYmD4' @ 0 : 0; will stop at '!scenes!wrfCKpVyj9dvYmD4' @ 13 : 1
+2026/06/30-19:33:00.182 1aac Compacting 1@1 + 1@2 files
+2026/06/30-19:33:00.185 1aac Generated table #294@1: 4 keys, 3332 bytes
+2026/06/30-19:33:00.185 1aac Compacted 1@1 + 1@2 files => 3332 bytes
+2026/06/30-19:33:00.186 1aac compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/06/30-19:33:00.186 1aac Delete type=2 #5
+2026/06/30-19:33:00.187 1aac Delete type=2 #293
+2026/06/30-19:33:00.193 1aac Manual compaction at level-1 from '!scenes!wrfCKpVyj9dvYmD4' @ 13 : 1 .. '!scenes!wrfCKpVyj9dvYmD4' @ 0 : 0; will stop at (end)

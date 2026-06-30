@@ -1,0 +1,7 @@
+2026/06/30-19:08:15.181 2530 Recovering log #288
+2026/06/30-19:08:15.190 2530 Delete type=0 #288
+2026/06/30-19:08:15.190 2530 Delete type=3 #286
+2026/06/30-19:33:00.011 1aac Level-0 table #293: started
+2026/06/30-19:33:00.011 1aac Level-0 table #293: 0 bytes OK
+2026/06/30-19:33:00.012 1aac Delete type=0 #291
+2026/06/30-19:33:00.016 1aac Manual compaction at level-0 from 'undefined' @ 72057594037927935 : 1 .. 'undefined' @ 0 : 0; will stop at (end)
